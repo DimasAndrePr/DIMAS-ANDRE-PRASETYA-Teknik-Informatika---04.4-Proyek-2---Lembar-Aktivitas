@@ -6,6 +6,7 @@ import matplotlib.pyplot as plt
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from modul_b.graph import Graph, GEDUNG
+#untuk nyiapin alat gambar sama ngambil data graf
 
 # Posisi skematik (bukan koordinat GPS asli), disusun agar label rapi dan tidak bertumpuk
 POS = {
@@ -59,6 +60,7 @@ GESER = {
     ("J", "M"): 0.50,
     ("M", "N"): 0.50,
 }
+#untuk ngatur letak titik dan tulisan di gambar
 
 g = Graph()
 plt.figure(figsize=(16, 9.5))
@@ -93,6 +95,7 @@ for a in g.adj:
             bbox=dict(fc="white", ec="none", pad=1.2, alpha=0.95),
             zorder=2,
         )
+#untuk gambar garis jalur sama jaraknya
 
 for v, (x, y) in POS.items():
     warna = "firebrick" if v == "A" else "steelblue"
@@ -110,6 +113,7 @@ for v, (x, y) in POS.items():
         bbox=dict(fc="white", ec="none", pad=1.0, alpha=0.88),
         zorder=4,
     )
+#untuk gambar titik gedung sama namanya
 
 plt.title(
     "Graf Kampus CampusLogix — UIN Suska Riau\n(14 Vertex, 3 Satu Arah & 17 Dua Arah / 37 Edge Berarah | Merah berpanah = satu arah, abu-abu = dua arah)",
@@ -122,3 +126,4 @@ plt.ylim(0.7, 9.3)
 plt.axis("off")
 plt.tight_layout()
 plt.savefig(Path(__file__).resolve().parent / "peta_graf_kampus.png", dpi=170)
+#untuk kasih judul terus disimpan jadi png
