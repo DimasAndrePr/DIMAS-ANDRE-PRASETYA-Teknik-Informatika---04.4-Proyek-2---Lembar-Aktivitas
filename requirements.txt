@@ -1,0 +1,2 @@
+# Hanya diperlukan untuk gambar_graf.py (main.py dan uji.py tidak memerlukan library eksternal)
+matplotlib>=3.8

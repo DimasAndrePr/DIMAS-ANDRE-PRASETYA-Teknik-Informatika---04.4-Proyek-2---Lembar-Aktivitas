@@ -1,0 +1,122 @@
+{
+ "gedung": {
+  "A": "Pos Gerbang UIN Suska",
+  "B": "Klinik UIN Suska",
+  "C": "Rektorat",
+  "D": "PTIPD",
+  "E": "Perpustakaan",
+  "F": "Masjid Al-Jami'ah",
+  "G": "Islamic Center",
+  "H": "PKM",
+  "I": "Fakultas Sains dan Teknologi",
+  "J": "Fakultas Tarbiyah",
+  "K": "Kantin FST",
+  "L": "Asrama Putra",
+  "M": "Fakultas Syariah dan Hukum",
+  "N": "FEIS"
+ },
+ "satu_arah": [
+  [
+   "A",
+   "B",
+   400
+  ],
+  [
+   "B",
+   "C",
+   200
+  ],
+  [
+   "B",
+   "H",
+   600
+  ]
+ ],
+ "dua_arah": [
+  [
+   "C",
+   "D",
+   44
+  ],
+  [
+   "D",
+   "E",
+   140
+  ],
+  [
+   "E",
+   "H",
+   230
+  ],
+  [
+   "E",
+   "G",
+   230
+  ],
+  [
+   "E",
+   "F",
+   110
+  ],
+  [
+   "H",
+   "G",
+   170
+  ],
+  [
+   "G",
+   "F",
+   160
+  ],
+  [
+   "G",
+   "I",
+   210
+  ],
+  [
+   "I",
+   "J",
+   110
+  ],
+  [
+   "J",
+   "F",
+   210
+  ],
+  [
+   "J",
+   "K",
+   105
+  ],
+  [
+   "I",
+   "K",
+   180
+  ],
+  [
+   "K",
+   "L",
+   150
+  ],
+  [
+   "F",
+   "M",
+   260
+  ],
+  [
+   "J",
+   "M",
+   300
+  ],
+  [
+   "F",
+   "N",
+   400
+  ],
+  [
+   "M",
+   "N",
+   220
+  ]
+ ]
+}
