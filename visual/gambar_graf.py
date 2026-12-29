@@ -1,6 +1,10 @@
+import sys
+from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from modul_b.graph import Graph, GEDUNG
 
 # Posisi skematik (bukan koordinat GPS asli), disusun agar label rapi dan tidak bertumpuk
@@ -117,4 +121,4 @@ plt.xlim(-1.0, 15.2)
 plt.ylim(0.7, 9.3)
 plt.axis("off")
 plt.tight_layout()
-plt.savefig("peta_graf_kampus.png", dpi=170)
+plt.savefig(Path(__file__).resolve().parent / "peta_graf_kampus.png", dpi=170)

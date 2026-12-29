@@ -28,7 +28,8 @@ Adjacency list dipilih karena graf sparse: 37 edge berarah dari maksimal 182 (14
     struktur/  Queue (antrean) dan linked list (riwayat)
     data/      dataset paket dan peta graf kampus
     modul_c/   integrasi aplikasi dan menu (Modul C)
+    visual/    script gambar dan visualisasi graf kampus
     main.py    menjalankan aplikasi
     uji.py     pengujian
 
-Gambar graf: `peta_graf_kampus.png`; buat ulang dengan `python gambar_graf.py` (perlu matplotlib).
+Gambar graf: `visual/peta_graf_kampus.png`; buat ulang dengan `python visual/gambar_graf.py` (perlu matplotlib).
